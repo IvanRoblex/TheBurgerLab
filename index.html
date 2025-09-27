@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Burger Lab - La Felicidad en cada Bocado</title>
+    <link rel="stylesheet" href="./style/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ============================================= -->
+    <!-- Encabezado y Navegación                      -->
+    <!-- ============================================= -->
+    <header class="header">
+        <div class="container">
+            <a href="#inicio" class="logo">The Burger Lab</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#menu">Menú</a></li>
+                    <li><a href="#sobre-nosotros">Sobre Nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ============================================= -->
+        <!-- Sección de Inicio (Hero)                     -->
+        <!-- ============================================= -->
+        <section id="inicio" class="hero-section">
+            <div class="hero-content">
+                <h1>La Felicidad en cada Bocado</h1>
+                <p>La hamburguesa perfecta está hecha con ciencia y pasión.</p>
+            </div>
+        </section>
+
+        <!-- ============================================= -->
+        <!-- Sección de Menú                              -->
+        <!-- ============================================= -->
+        <section id="menu" class="menu-section">
+            <div class="container">
+                <h2>Nuestro Menú</h2>
+                <div class="menu-grid">
+                    <!-- Hamburguesa 1 -->
+                    <div class="menu-item">
+                        <img src="./img/HClasica.avif" alt="Hamburguesa Clásica">
+                        <h3>La Clásica</h3>
+                        <p>Carne de res premium, queso cheddar, lechuga, tomate y nuestra salsa secreta.</p>
+                        <span class="price">$12.99</span>
+                    </div>
+                    <!-- Hamburguesa 2 -->
+                    <div class="menu-item">
+                        <img src="./img/HBBQ.avif" alt="Hamburguesa BBQ">
+                        <h3>BBQ Fusion</h3>
+                        <p>Carne de res, aros de cebolla crujientes, tocino ahumado y salsa BBQ casera.</p>
+                        <span class="price">$14.99</span>
+                    </div>
+                    <!-- Hamburguesa 3  -->
+                    <div class="menu-item">
+                        <img src="./img/HVeggie.avif" alt="Hamburguesa Veggie">
+                        <h3>El Experimento Veggie</h3>
+                        <p>Hamburguesa a base de plantas, aguacate, brotes y mayonesa de chipotle.</p>
+                        <span class="price">$13.99</span>
+                    </div>
+                    <!-- Hamburguesa 4  -->
+                    <div class="menu-item">
+                        <img src="./img/HVolcan.avif" alt="Hamburguesa Picante">
+                        <h3>Volcán de Fuego</h3>
+                        <p>Doble carne, queso pepper jack, jalapeños frescos y una infusión de sriracha.</p>
+                        <span class="price">$15.99</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================= -->
+        <!-- Sección Sobre Nosotros                       -->
+        <!-- ============================================= -->
+        <section id="sobre-nosotros" class="about-section">
+            <div class="container">
+                <h2>Nuestra Filosofía</h2>
+                <p>
+                    En "The Burger Lab", creemos que una gran hamburguesa es una obra de arte y ciencia. Nacimos de la pasión por la comida honesta y de calidad. Seleccionamos solo los ingredientes más frescos y locales, desde nuestra carne molida diariamente hasta los panes artesanales que la abrazan. Cada hamburguesa es un experimento de sabor diseñado para ofrecerte una experiencia inolvidable.
+                </p>
+            </div>
+        </section>
+
+        <!-- ============================================= -->
+        <!-- Sección de Contacto                          -->
+        <!-- ============================================= -->
+        <section id="contacto" class="contact-section">
+            <div class="container">
+                <h2>Contáctanos</h2>
+                <div class="contact-wrapper">
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <input type="text" name="name" placeholder="Tu Nombre" required>
+                            <input type="email" name="email" placeholder="Tu Email" required>
+                            <textarea name="message" placeholder="Tu Mensaje" rows="5" required></textarea>
+                            <button type="submit" class="btn">Enviar Mensaje</button>
+                        </form>
+                    </div>
+                    <div class="contact-info">
+                        <h3>Visítanos</h3>
+                        <p>Av. Innovación 123, Colonia Gourmet<br>Ciudad Creativa, México</p>
+                        <h3>Horario de Atención</h3>
+                        <p>Lunes a Jueves: 12pm - 10pm<br>Viernes a Domingo: 12pm - 12am</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================= -->
+    <!-- Pie de página                                -->
+    <!-- ============================================= -->
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+            <p>&copy; 2024 The Burger Lab. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,298 @@
+/* ============================================= */
+/* Estilos Globales y Variables                  */
+/* ============================================= */
+:root {
+    --primary-color: #FFC300; /* Amarillo vibrante */
+    --secondary-color: #2c2c2c; /* Negro/Gris oscuro */
+    --text-color: #f4f4f4; /* Blanco roto */
+    --background-color: #1a1a1a; /* Fondo oscuro */
+    --font-primary: 'Oswald', sans-serif;
+    --font-secondary: 'Lato', sans-serif;
+    --scroll-behavior: smooth;
+}
+
+html {
+    scroll-behavior: var(--scroll-behavior);
+    scroll-padding-top: 80px; /* Ajuste para el header fijo */
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-secondary);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-primary);
+    color: var(--primary-color);
+    text-transform: uppercase;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+}
+
+section {
+    padding: 60px 0;
+}
+
+/* ============================================= */
+/* Encabezado y Navegación                      */
+/* ============================================= */
+.header {
+    background-color: rgba(26, 26, 26, 0.9);
+    padding: 15px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    transition: background-color 0.3s ease;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--font-primary);
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.main-nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+}
+
+.main-nav li {
+    margin-left: 25px;
+}
+
+.main-nav a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover {
+    color: var(--primary-color);
+}
+
+
+/* ============================================= */
+/* Sección de Inicio (Hero)                     */
+/* ============================================= */
+.hero-section {
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../img/HFondo.avif');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 4.5rem;
+    margin: 0;
+    color: white;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+    font-family: var(--font-secondary);
+    color: var(--primary-color);
+}
+
+/* ============================================= */
+/* Sección de Menú                              */
+/* ============================================= */
+.menu-section {
+    background-color: var(--secondary-color);
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.menu-item {
+    background-color: var(--background-color);
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+}
+
+.menu-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.menu-item h3 {
+    margin: 15px 0 10px;
+    font-size: 1.5rem;
+}
+
+.menu-item p {
+    padding: 0 15px;
+    font-size: 0.9rem;
+    flex-grow: 1;
+}
+
+.menu-item .price {
+    font-family: var(--font-primary);
+    font-size: 1.4rem;
+    color: var(--primary-color);
+    font-weight: 700;
+    margin-top: 15px;
+    display: block;
+}
+
+/* ============================================= */
+/* Sección Sobre Nosotros                       */
+/* ============================================= */
+.about-section {
+    text-align: center;
+}
+
+.about-section .container {
+    max-width: 800px;
+}
+
+/* ============================================= */
+/* Sección de Contacto                          */
+/* ============================================= */
+.contact-section {
+    background-color: var(--secondary-color);
+}
+
+.contact-wrapper {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+    margin-bottom: 15px;
+    padding: 15px;
+    background-color: #333;
+    border: 1px solid #444;
+    border-radius: 5px;
+    color: var(--text-color);
+    font-size: 1rem;
+}
+
+.btn {
+    padding: 15px 20px;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #ffd54f; /* Un amarillo más claro */
+}
+
+.contact-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+/* ============================================= */
+/* Pie de página                                */
+/* ============================================= */
+.footer {
+    background-color: #000;
+    color: #aaa;
+    text-align: center;
+    padding: 30px 0;
+}
+
+.social-links a {
+    color: #aaa;
+    text-decoration: none;
+    margin: 0 15px;
+    transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: var(--primary-color);
+}
+
+.footer p {
+    margin-top: 20px;
+    font-size: 0.9rem;
+}
+
+/* ============================================= */
+/* Diseño Responsivo (Media Queries)            */
+/* ============================================= */
+@media (max-width: 768px) {
+    .header .container {
+        flex-direction: column;
+    }
+    .main-nav ul {
+        margin-top: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .main-nav li {
+        margin: 5px 10px;
+    }
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+    .hero-content p {
+        font-size: 1.2rem;
+    }
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+    }
+    .contact-info {
+        margin-top: 40px;
+        text-align: center;
+    }
+}
